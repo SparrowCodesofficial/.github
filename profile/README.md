@@ -24,7 +24,7 @@
 
 ### What we build
 
-| | |
+| Product | What it does |
 | --- | --- |
 | [**Models API**](https://sparrowcodes.com/platform) | Models from Anthropic, OpenAI, Google, DeepSeek, Qwen and more behind one key, with automatic fallback and a clear cost on every request. Works with the OpenAI and Anthropic SDKs. |
 | [**SparrowCodes CLI**](https://sparrowcodes.com/cli) | A coding agent for your terminal that works with any model in the catalog, on macOS, Linux and Windows. |
@@ -64,7 +64,7 @@ sparrowcodes plugin install sparrowcodes-video
 
 ### Repositories
 
-| Repository | |
+| Repository | What it is |
 | --- | --- |
 | [sparrowcodes-plugins](https://github.com/SparrowCodesofficial/sparrowcodes-plugins) | The official plugin marketplace. The CLI adds it automatically; in Claude Code, `/plugin marketplace add SparrowCodesofficial/sparrowcodes-plugins`. |
 
